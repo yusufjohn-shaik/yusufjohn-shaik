@@ -11,7 +11,7 @@
 <!-- Live Status & Quick Identity Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Status-🟢_Building_%26_Optimizing-0b0f17?style=for-the-badge&logoColor=38bdf8" alt="Status" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Algorithms-0b0f17?style=for-the-badge&logoColor=38bdf8" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stck_%26_Algorithms-0b0f17?style=for-the-badge&logoColor=38bdf8" alt="Focus" />
   <img src="https://img.shields.io/badge/Location-India_%F0%9F%87%AE%F0%9F%87%B3-0b0f17?style=for-the-badge&logoColor=38bdf8" alt="Location" />
 </p>
 
