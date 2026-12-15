@@ -45,7 +45,7 @@
         Computer Science undergraduate &amp; Full-Stack Developer passionate about engineering clean, responsive digital products and solving challenging algorithmic problems.
       </p>
       <p>
-        💻 <b>Frontend:</b> Building modern, responsive UIs with <b>React.js</b>, <b>Tailwind CSS</b>, and <b>Vite</b>.<br/>
+        💻 <b>Frontend:</b> Building modern, responsive UI's with <b>React.js</b>, <b>Tailwind CSS</b>, and <b>Vite</b>.<br/>
         ⚙️ <b>Backend:</b> Architecting RESTful APIs and database persistence with <b>Python</b>, <b>Flask</b>, and <b>MySQL</b>.<br/>
         🧠 <b>DSA:</b> <b>150+ Day Active Streak</b> on LeetCode mastering optimal patterns in <b>C++</b> &amp; <b>Python</b>.<br/>
         🚀 <b>Currently:</b> Building full-stack web platforms, exploring system design, and shipping open-source software.
